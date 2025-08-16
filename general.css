@@ -1,0 +1,294 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+html {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+}
+
+:root {
+  --default-font: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --heading-font: "Raleway", sans-serif;
+  --nav-font: "Poppins", sans-serif;
+  --background-color: #ffffff;
+  --default-color: #444444;
+  --heading-color: #040677;
+  --accent-color: #1acc8d;
+  --surface-color: #ffffff;
+}
+
+body {
+  color: var(--default-color);
+  background-color: var(--background-color);
+  font-family: var(--default-font);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--heading-color);
+  font-family: var(--heading-font);
+  line-height: 1.2;
+}
+
+.padd-10 {
+  padding: 1rem 10rem;
+}
+
+.padd-5{
+  padding: 5rem;
+}
+
+.mar-5 {
+  margin: 5rem 0rem;
+}
+
+.section{
+  scroll-margin-top: 5rem;
+}
+
+.sticky .nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  box-shadow: 0px 0px 32px 12px rgb(0, 0, 0, 0.1);
+  transition: all 0.5s;
+  background-color: #37517eb5;
+  z-index: 99999;
+}
+
+.Titles {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  margin: 2rem 0;
+}
+
+.Titles p {
+  font-size: 14px;
+  font-family: var(--heading-font);
+  width: max-content;
+  position: relative;
+  line-height: 1rem;
+  margin-bottom: 1rem;
+}
+
+.Titles h3 {
+  font-size: 30px;
+}
+
+.Titles p::after {
+  position: absolute;
+  content: "";
+  bottom: 3px;
+  left: 110%;
+  width: 100%;
+  height: 1px;
+  background-color: var(--accent-color);
+}
+
+/*--------------------------------------------------------------
+Scroll Top Button
+--------------------------------------------------------------*/
+.scroll-top {
+  position: fixed;
+  visibility: hidden;
+  opacity: 0;
+  right: 15px;
+  bottom: 15px;
+  z-index: 99999;
+  background-color: var(--accent-color);
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+  transition: all 0.4s;
+}
+
+.scroll-top i {
+  font-size: 24px;
+  color: var(--contrast-color);
+  line-height: 0;
+}
+
+.scroll-top:hover {
+  background-color: color-mix(in srgb, var(--accent-color), transparent 20%);
+  color: var(--contrast-color);
+}
+
+.scroll-top.active {
+  visibility: visible;
+  opacity: 1;
+}
+
+/* RESPONSIVE WEB SECTION */
+@media (max-width: 1100px) {
+  .padd-10 {
+    padding: 1rem 5rem;
+  }
+  .navBox {
+    display: none;
+  }
+
+  .navToggle {
+    display: flex;
+    font-size: 3rem;
+    color: var(--surface-color);
+  }
+
+  .navToggle .close {
+    display: none;
+  }
+
+  .stick .navBox {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    position: fixed;
+    right: 1rem;
+    top: 8rem;
+    background-color: var(--background-color);
+    padding: 2rem;
+    width: 15rem;
+    border-radius: 1rem;
+    z-index: 999;
+    gap: 1rem;
+    box-shadow: 1px 1px 20px rgba(0, 0, 0, 0.1);
+  }
+
+  .stick .navLink {
+    color: var(--default-color);
+  }
+
+  .stick .close {
+    display: flex;
+  }
+  .stick .open {
+    display: none;
+  }
+
+  .abt1 {
+    grid-template-columns: 1fr;
+  }
+
+  .teams{
+    grid-template-columns: 1fr 1fr;
+    row-gap: 5rem;
+  }
+
+  .features,
+  .galleries {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .priceList{
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .header {
+    grid-template-columns: 1fr;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .headerImg {
+    grid-row: 1;
+    width: 50%;
+    justify-self: center;
+  }
+
+  .hbtns {
+    justify-content: center;
+  }
+
+  .detailList .title{
+    text-align: center;
+  }
+
+  .detailInfo,
+  .detailInfos {
+    grid-template-columns: 1fr;
+    column-gap: 4rem;
+  }
+
+  .detailImg{
+    grid-row: 1;
+  }
+
+  .faq,
+  .ctInfo{
+    grid-template-columns: 1fr;
+  }
+
+  .footListBox{
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 750px) {
+  .features,
+  .galleries {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .teams,
+  .priceList{
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .padd-10 {
+    padding: 1rem 2rem;
+  }
+
+  .padd-5{
+    padding: 5rem 2rem;
+  }
+
+  .headerImg {
+    width: 100%;
+  }
+
+  .abtClip,
+  .galleries {
+    grid-template-columns: 1fr;
+  }
+
+  .row1 {
+    margin-top: 0;
+  }
+
+  .feature .colored {
+    padding: 5rem 2rem;
+  }
+
+  .eachSlides{
+    width: 90%;
+  }
+
+  .footListBox{
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 450px) {
+  .features {
+    grid-template-columns: 1fr;
+  }
+}

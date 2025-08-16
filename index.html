@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bootsland</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="general.css" />
+
+    <!-- icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <section class="headerBox" id="home">
+      <div class="hero">
+        <nav class="nav padd-10">
+          <p class="logo">Bootsland</>
+          <div class="navLists">
+            <ul class="navBox">
+              <li class="navList">
+                <a href="#home" class="navLink navActive">Home</a>
+              </li>
+              <li class="navList">
+                <a href="#About" class="navLink">About</a>
+              </li>
+              <li class="navList">
+                <a href="#Details" class="navLink">Details</a>
+              </li>
+              <li class="navList">
+                <a href="#Gallery" class="navLink">Gallery</a>
+              </li>
+              <li class="navList"><a href="#Team" class="navLink">Team</a></li>
+              <li class="navList">
+                <a href="#Pricing" class="navLink">Pricing</a>
+              </li>
+              <li class="navList drop1">
+                <a href="#faq" class="navLink"
+                  ><span>Dropdown</span><i class="fa-solid fa-chevron-down"></i
+                ></a>
+                <ul class="dropped1">
+                  <li class="drop">Dropdown 1</li>
+                  <li class="drop drop2">
+                    <span>Deep Dropdown</span
+                    ><i class="fa-solid fa-chevron-down"></i>
+                    <ul class="dropped2">
+                      <li class="drop">Deep Dropdown 1</li>
+                      <li class="drop">Deep Dropdown 2</li>
+                      <li class="drop">Deep Dropdown 3</li>
+                      <li class="drop">Deep Dropdown 4</li>
+                      <li class="drop">Deep Dropdown 5</li>
+                    </ul>
+                  </li>
+                  <li class="drop">Dropdown 2</li>
+                  <li class="drop">Dropdown 3</li>
+                  <li class="drop">Dropdown 4</li>
+                </ul>
+              </li>
+              <li class="navList">
+                <a href="#Contact" class="navLink">Contact</a>
+              </li>
+            </ul>
+            <div class="navToggle">
+              <i class="fa-solid fa-bars open"></i>
+              <i class="fa-solid fa-xmark close"></i>
+            </div>
+          </div>
+        </nav>
+        <header class="header padd-10">
+          <div class="headerTextBox">
+            <h1 class="heading">
+              Build Your Landing Page With <span>Bootslander</span>
+            </h1>
+            <p class="subHeading">
+              We are team of talented designers making websites with Bootstrap
+            </p>
+            <div class="hbtns">
+              <button class="btn">Get Started</button>
+              <div class="watch">
+                <i class="fa-regular fa-circle-play"></i>
+                <p>Watch Video</p>
+              </div>
+            </div>
+          </div>
+          <img class="headerImg" src="img/hero-img.png" alt="" />
+        </header>
+
+        <svg
+          class="hero-waves"
+          xmlns="http://www.w3.org/2000/svg"
+          xmlns:xlink="http://www.w3.org/1999/xlink"
+          viewBox="0 24 150 28 "
+          preserveAspectRatio="none"
+        >
+          <defs>
+            <path
+              id="wave-path"
+              d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z"
+            ></path>
+          </defs>
+          <g class="wave1">
+            <use xlink:href="#wave-path" x="50" y="3"></use>
+          </g>
+          <g class="wave2">
+            <use xlink:href="#wave-path" x="50" y="0"></use>
+          </g>
+          <g class="wave3">
+            <use xlink:href="#wave-path" x="50" y="9"></use>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <section class="about padd-10 mar-5 section" id="About">
+      <div class="abt1">
+        <div class="abtArticle">
+          <p class="mini">About Us</p>
+          <h3 class="Title">Ducimus rerum libero reprehenderit cumque</h3>
+          <p class="Article">
+            Ipsa sint sit. Quis ducimus tempore dolores impedit et dolor cumque
+            alias maxime. Enim reiciendis minus et rerum hic non. Dicta quas cum
+            quia maiores iure. Quidem nulla qui assumenda incidunt voluptatem
+            tempora deleniti soluta.
+          </p>
+          <button class="abtBtn"><span>Read More</span></button>
+        </div>
+        <div class="abtClip">
+          <div class="row1">
+            <div class="abtGrid">
+              <i class="fa-solid fa-building"></i>
+              <h4 class="title">Eius provident</h4>
+              <p class="sub">
+                Magni repellendus vel ullam hic officia accusantium ipsa dolor
+                omnis dolor voluptatem
+              </p>
+            </div>
+            <div class="abtGrid">
+              <i class="fa-solid fa-terminal"></i>
+              <h4 class="title">Rerum aperiam</h4>
+              <p class="sub">
+                Autem saepe animi et aut aspernatur culpa facere. Rerum saepe
+                rerum voluptates quia
+              </p>
+            </div>
+          </div>
+          <div class="row">
+            <div class="abtGrid">
+              <i class="fa-solid fa-heart-pulse"></i>
+              <h4 class="title">Veniam omnis</h4>
+              <p class="sub">
+                Omnis perferendis molestias culpa sed. Recusandae quas possimus.
+                Quod consequatur corrupti
+              </p>
+            </div>
+            <div class="abtGrid">
+              <i class="fa-regular fa-clipboard"></i>
+              <h4 class="title">Delares sapiente</h4>
+              <p class="sub">
+                Sint et dolor voluptas minus possimus nostrum. Reiciendis
+                commodi eligendi omnis quideme lorenda
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature section">
+      <div class="features mar-5 padd-10">
+        <li class="features-item">
+          <i class="fa-regular fa-eye" style="color: #ffbb2c"></i>
+          <p>Lorem Ipsum</p>
+        </li>
+        <li class="features-item">
+          <i class="fa fa-infinity" style="color: #5578ff"></i>
+          <p>Dolor Sitema</p>
+        </li>
+        <li class="features-item">
+          <i class="fa-solid fa-graduation-cap" style="color: #e80368"></i>
+          <p>Sed perspiciatis</p>
+        </li>
+        <li class="features-item">
+          <i class="fa-solid fa-box-open" style="color: #e361ff"></i>
+          <p>Magni Dolores</p>
+        </li>
+        <li class="features-item">
+          <i class="fa fa-shuffle" style="color: #47aeff"></i>
+          <p>Nemo Enim</p>
+        </li>
+        <li class="features-item">
+          <i class="fa-regular fa-star" style="color: #ffa76e"></i>
+          <p>Eiusmod Tempor</p>
+        </li>
+        <li class="features-item">
+          <i class="fa-solid fa-diamond" style="color: #11dbcf"></i>
+          <p>Midela Teren</p>
+        </li>
+        <li class="features-item">
+          <i class="fa-solid fa-video" style="color: #4233ff"></i>
+          <p>Pira Neve</p>
+        </li>
+        <li class="features-item">
+          <i class="fa-solid fa-terminal" style="color: #b2904f"></i>
+          <p>Dirada Pack</p>
+        </li>
+        <li class="features-item">
+          <i class="fa-solid fa-basketball" style="color: #b20969"></i>
+          <p>Moton Ideal</p>
+        </li>
+        <li class="features-item">
+          <i class="fa-solid fa-wave-square" style="color: #ff5828"></i>
+          <p>Verdo Park</p>
+        </li>
+        <li class="features-item">
+          <i class="fa-regular fa-sun" style="color: #29cc61"></i>
+          <p>Flavor Nivelanda</p>
+        </li>
+      </div>
+
+      <div class="features colored">
+        <li class="eachFeature">
+          <p class="title">232</p>
+          <p class="sub">Happy Client</p>
+        </li>
+        <li class="eachFeature">
+          <p class="title">21</p>
+          <p class="sub">Projects</p>
+        </li>
+        <li class="eachFeature">
+          <p class="title">1463</p>
+          <p class="sub">Hours Of Support</p>
+        </li>
+        <li class="eachFeature">
+          <p class="title">15</p>
+          <p class="sub">Hard Workers</p>
+        </li>
+      </div>
+    </section>
+
+    <section class="details padd-10" id="Details">
+      <div class="Titles">
+        <p>DETAILS</p>
+        <h3>CHECK OUR DETAILS</h3>
+      </div>
+
+      <div class="detail">
+        <div class="detailInfo">
+          <img class="detailImg" src="img/details-1.png" alt="" />
+          <ul class="detailList">
+            <li class="title">
+              Voluptatem dignissimos provident quasi corporis voluptates sit
+              assumenda.
+            </li>
+            <li class="article">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </li>
+            <li class="article">
+              Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+              irure dolor in reprehenderit in voluptate velit esse cillum dolore
+              eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+              proident, sunt in culpa qui officia deserunt mollit anim id est
+              laborum
+            </li>
+          </ul>
+        </div>
+        <div class="detailInfos">
+          <ul class="detailList">
+            <li class="title">Corporis temporibus maiores provident</li>
+            <li class="article">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </li>
+            <li class="article">
+              Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+              irure dolor in reprehenderit in voluptate velit esse cillum dolore
+              eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+              proident, sunt in culpa qui officia deserunt mollit anim id est
+              laborum
+            </li>
+          </ul>
+          <img class="detailImg" src="img/details-2.png" alt="" />
+        </div>
+        <div class="detailInfo">
+          <img class="detailImg" src="img/details-3.png" alt="" />
+          <ul class="detailList">
+            <li class="title">
+              Sunt consequatur ad ut est nulla consectetur reiciendis animi
+              voluptas
+            </li>
+            <li class="article">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </li>
+            <li class="article">
+              Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+              irure dolor in reprehenderit in voluptate velit esse cillum dolore
+              eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+              proident, sunt in culpa qui officia deserunt mollit anim id est
+              laborum
+            </li>
+          </ul>
+        </div>
+        <div class="detailInfos">
+          <ul class="detailList">
+            <li class="title">
+              Quas et necessitatibus eaque impedit ipsum animi consequatur
+              incidunt in
+            </li>
+            <li class="article">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </li>
+            <li class="article">
+              Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+              irure dolor in reprehenderit in voluptate velit esse cillum dolore
+              eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+              proident, sunt in culpa qui officia deserunt mollit anim id est
+              laborum
+            </li>
+          </ul>
+          <img class="detailImg" src="img/details-4.png" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery section" id="Gallery">
+      <div class="Titles padd-10">
+        <p>GALLERY</p>
+        <h3>CHECK OUR GALLERY</h3>
+      </div>
+
+      <div class="galleries padd-10">
+        <li>
+          <img src="img/gallery/gallery-1.jpg" alt="" />
+        </li>
+        <li>
+          <img src="img/gallery/gallery-2.jpg" alt="" />
+        </li>
+        <li>
+          <img src="img/gallery/gallery-3.jpg" alt="" />
+        </li>
+        <li>
+          <img src="img/gallery/gallery-4.jpg" alt="" />
+        </li>
+        <li>
+          <img src="img/gallery/gallery-5.jpg" alt="" />
+        </li>
+        <li>
+          <img src="img/gallery/gallery-6.jpg" alt="" />
+        </li>
+        <li>
+          <img src="img/gallery/gallery-7.jpg" alt="" />
+        </li>
+        <li>
+          <img src="img/gallery/gallery-8.jpg" alt="" />
+        </li>
+      </div>
+
+      <div class="slider">
+        <swiper-container
+          class="mySwiper"
+          pagination="true"
+          pagination-clickable="true"
+          space-between="30"
+          autoplay-delay="2500"
+          loop="true"
+          autoplay-disable-on-interaction="false"
+        >
+          <swiper-slide
+            ><div class="eachSlides">
+              <img
+                class="image"
+                src="img/testimonials/testimonials-1.jpg"
+                alt=""
+              />
+              <p class="name">Saul Goodman</p>
+              <p class="post">Ceo &amp; Founder</p>
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="article">
+                <i class="fa fa-quote quote-icon-left"></i>
+                <span
+                  >Proin iaculis purus consequat sem cure digni ssim donec
+                  porttitora entum suscipit rhoncus. Accusantium quam, ultricies
+                  eget id, aliquam eget nibh et. Maecen aliquam, risus at
+                  semper.</span
+                >
+                <i class="fa fa-quote quote-icon-right"></i>
+              </p></div
+          ></swiper-slide>
+          <swiper-slide
+            ><div class="eachSlides">
+              <img
+                class="image"
+                src="img/testimonials/testimonials-2.jpg"
+                alt=""
+              />
+              <p class="name">Sara Wilsson</p>
+              <p class="post">Designer</p>
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="article">
+                <i class="fa fa-quote quote-icon-left"></i>
+                <span
+                  >Export tempor illum tamen malis malis eram quae irure esse
+                  labore quem cillum quid cillum eram malis quorum velit fore
+                  eram velit sunt aliqua noster fugiat irure amet legam anim
+                  culpa.</span
+                >
+                <i class="fa fa-quote quote-icon-right"></i>
+              </p></div
+          ></swiper-slide>
+          <swiper-slide
+            ><div class="eachSlides">
+              <img
+                class="image"
+                src="img/testimonials/testimonials-3.jpg"
+                alt=""
+              />
+              <p class="name">Jena Karlis</p>
+              <p class="post">Store Owner</p>
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="article">
+                <i class="fa fa-quote quote-icon-left"></i>
+                <span
+                  >Enim nisi quem export duis labore cillum quae magna enim sint
+                  quorum nulla quem veniam duis minim tempor labore quem eram
+                  duis noster aute amet eram fore quis sint minim.</span
+                >
+                <i class="fa fa-quote quote-icon-right"></i>
+              </p></div
+          ></swiper-slide>
+          <swiper-slide
+            ><div class="eachSlides">
+              <img
+                class="image"
+                src="img/testimonials/testimonials-4.jpg"
+                alt=""
+              />
+              <p class="name">Matt Brandon</p>
+              <p class="post">Freelancer</p>
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="article">
+                <i class="fa fa-quote quote-icon-left"></i>
+                <span
+                  >Fugiat enim eram quae cillum dolore dolor amet nulla culpa
+                  multos export minim fugiat minim velit minim dolor enim duis
+                  veniam ipsum anim magna sunt elit fore quem dolore labore
+                  illum veniam.</span
+                >
+                <i class="fa fa-quote quote-icon-right"></i>
+              </p></div
+          ></swiper-slide>
+          <swiper-slide
+            ><div class="eachSlides">
+              <img
+                class="image"
+                src="img/testimonials/testimonials-5.jpg"
+                alt=""
+              />
+              <p class="name">John Larson</p>
+              <p class="post">Entrepreneur</p>
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="article">
+                <i class="fa fa-quote quote-icon-left"></i>
+                <span
+                  >Quis quorum aliqua sint quem legam fore sunt eram irure
+                  aliqua veniam tempor noster veniam enim culpa labore duis sunt
+                  culpa nulla illum cillum fugiat legam esse veniam culpa fore
+                  nisi cillum quid.</span
+                >
+                <i class="fa fa-quote quote-icon-right"></i>
+              </p></div
+          ></swiper-slide>
+        </swiper-container>
+        <div class="sliderContent"></div>
+      </div>
+    </section>
+
+    <section class="team section" id="Team">
+      <div class="Titles padd-10">
+        <p>TEAM</p>
+        <h3>OUR HARD WORKING TEAM</h3>
+      </div>
+
+      <div class="teams padd-10">
+        <li class="teamItem">
+          <img src="img/team/team-1.jpg" alt="" />
+          <div class="teamProfile">
+            <h4 class="name">Walter White</h4>
+            <div class="row">
+              <p class="post">Chief Executive Officer</p>
+              <div class="socials">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="teamItem">
+          <img src="img/team/team-2.jpg" alt="" />
+          <div class="teamProfile">
+            <h4 class="name">Sarah Jhonson</h4>
+            <div class="row">
+              <p class="post">Product Manager</p>
+              <div class="socials">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="teamItem">
+          <img src="img/team/team-3.jpg" alt="" />
+          <div class="teamProfile">
+            <h4 class="name">William Anderson</h4>
+            <div class="row">
+              <p class="post">CTO</p>
+              <div class="socials">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+              </div>
+            </div>
+          </div>
+        </li>
+      </div>
+    </section>
+
+    <section class="pricing padd-10 mar-5 section" id="Pricing">
+      <div class="Titles">
+        <p>PRICING</p>
+        <h3>CHECK OUR PRICING</h3>
+      </div>
+
+      <div class="priceList">
+        <div class="eachPrice">
+          <h3 class="title">Free Plan</h3>
+          <p class="sub">
+            Ullam mollitia quasi nobis soluta in voluptatum et sint palora dex
+            strater
+          </p>
+          <p class="price"><sup>$</sup><span>0</span>/month</p>
+          <button class="priceBtn">Start a free trial</button>
+          <p class="card">No credit card required</p>
+          <ul>
+            <li>
+              <i class="fa-solid fa-check"></i>
+              <span>Quam adipiscing vitae proin</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-check"></i>
+              <span>Nec feugiat nisl pretium</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-check"></i>
+              <span>Nulla at volutpat diam uteera</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-xmark" style="color: gray"></i>
+              <span style="text-decoration: line-through; color: gray"
+                >Pharetra massa massa ultricies</span
+              >
+            </li>
+            <li>
+              <i class="fa-solid fa-xmark" style="color: gray"></i>
+              <span style="text-decoration: line-through; color: gray"
+                >Massa ultricies mi quis hendrerit</span
+              >
+            </li>
+            <li>
+              <i class="fa-solid fa-xmark" style="color: gray"></i>
+              <span style="text-decoration: line-through; color: gray"
+                >Voluptate id voluptas qui sed aperiam rerum</span
+              >
+            </li>
+            <li>
+              <i class="fa-solid fa-xmark" style="color: gray"></i>
+              <span style="text-decoration: line-through; color: gray"
+                >Iure nihil dolores recusandae odit voluptatibus</span
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="eachPrice special">
+          <h3 class="title">Business Plan</h3>
+          <p class="sub">
+            Ullam mollitia quasi nobis soluta in voluptatum et sint palora dex
+            strater
+          </p>
+          <p class="price"><sup>$</sup><span>29</span>/month</p>
+          <button class="priceBtn">Start a free trial</button>
+          <p class="card">No credit card required</p>
+          <ul>
+            <li>
+              <i class="fa-solid fa-check"></i>
+              <span>Quam adipiscing vitae proin</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-check"></i>
+              <span>Nec feugiat nisl pretium</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-check"></i>
+              <span>Nulla at volutpat diam uteera</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-check"></i>
+              <span>Pharetra massa massa ultricies</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-check"></i>
+              <span>Massa ultricies mi quis hendrerit</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-check"></i>
+              <span>Voluptate id voluptas qui sed aperiam rerum</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-xmark" style="color: gray"></i>
+              <span style="text-decoration: line-through; color: gray"
+                >Iure nihil dolores recusandae odit voluptatibus</span
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="eachPrice">
+          <h3 class="title">Developer Plan</h3>
+          <p class="sub">
+            Ullam mollitia quasi nobis soluta in voluptatum et sint palora dex
+            strater
+          </p>
+          <p class="price"><sup>$</sup><span>49</span>/month</p>
+          <button class="priceBtn">Start a free trial</button>
+          <p class="card">No credit card required</p>
+          <ul>
+            <li>
+              <i class="fa-solid fa-check"></i
+              ><span>Quam adipiscing vitae proin</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-check"></i
+              ><span>Nec feugiat nisl pretium</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-check"></i
+              ><span>Nulla at volutpat diam uteera</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-check"></i
+              ><span>Pharetra massa massa ultricies</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-check"></i
+              ><span>Massa ultricies mi quis hendrerit</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-check"></i
+              ><span>Voluptate id voluptas qui sed aperiam rerum</span>
+            </li>
+            <li>
+              <i class="fa-solid fa-check"></i>
+              <span>Iure nihil dolores recusandae odit voluptatibus</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq padd-5" id="faq">
+      <div class="text">
+        <p class="title">Frequently Asked <b>Questions</b></p>
+        <article class="sub">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+          eiusmod tempor incididunt ut labore et dolore magna aliqua. Duis aute
+          irure dolor in reprehenderit
+        </article>
+        <details open>
+          <summary>
+            <p>Non consectetur a erat nam at lectus urna duis?</p>
+            <i class="fa fa-chevron-down"></i>
+          </summary>
+          <article>
+            Feugiat pretium nibh ipsum consequat. Tempus iaculis urna id
+            volutpat lacus laoreet non curabitur gravida. Venenatis lectus magna
+            fringilla urna porttitor rhoncus dolor purus non.
+          </article>
+        </details>
+        <details>
+          <summary>
+            <p>
+              Feugiat scelerisque varius morbi enim nunc faucibus a
+              pellentesque?
+            </p>
+            <i class="fa fa-chevron-down"></i>
+          </summary>
+          <article>
+            Dolor sit amet consectetur adipiscing elit pellentesque habitant
+            morbi. Id interdum velit laoreet id donec ultrices. Fringilla
+            phasellus faucibus scelerisque eleifend donec pretium. Est
+            pellentesque elit ullamcorper dignissim. Mauris ultrices eros in
+            cursus turpis massa tincidunt dui.
+          </article>
+        </details>
+        <details>
+          <summary>
+            <p>Dolor sit amet consectetur adipiscing elit pellentesque?</p>
+            <i class="fa fa-chevron-down"></i>
+          </summary>
+          <article>
+            Eleifend mi in nulla posuere sollicitudin aliquam ultrices sagittis
+            orci. Faucibus pulvinar elementum integer enim. Sem nulla pharetra
+            diam sit amet nisl suscipit. Rutrum tellus pellentesque eu
+            tincidunt. Lectus urna duis convallis convallis tellus. Urna
+            molestie at elementum eu facilisis sed odio morbi quis
+          </article>
+        </details>
+      </div>
+      <img src="img/faq.jpg" alt="" />
+    </section>
+
+    <section class="contact section" id="Contact">
+      <div class="Titles padd-10">
+        <p>CONTACT</p>
+        <h3>CHECK OUR CONTACT</h3>
+      </div>
+
+      <div class="ctInfo padd-10">
+        <div class="ct">
+          <li class="ctList">
+            <i class="fa-solid fa-bars"></i>
+            <div class="text">
+              <b>Address</b>
+              <p>A108 Adam Street, New York, NY 535022</p>
+            </div>
+          </li>
+          <li class="ctList">
+            <i class="fa-solid fa-bars"></i>
+            <div class="text">
+              <b>Call Us</b>
+              <p>+1 5589 55488 55</p>
+            </div>
+          </li>
+          <li class="ctList">
+            <i class="fa-solid fa-bars"></i>
+            <div class="text">
+              <b>Email Us</b>
+              <p>info@example.com</p>
+            </div>
+          </li>
+        </div>
+        <form action="" class="ctInfoBox">
+          <div class="rowed">
+            <input type="text" class="ctInput" placeholder="Your Name" />
+            <input type="text" class="ctInput" placeholder="Your Email" />
+          </div>
+          <input
+            type="text"
+            class="ctInput"
+            style="margin-bottom: 2rem"
+            placeholder="Subject"
+          />
+          <textarea
+            class="message"
+            name=""
+            id=""
+            placeholder="Message"
+          ></textarea>
+          <button class="ctbtn">Send Message</button>
+        </form>
+      </div>
+
+      <footer class="footer padd-5">
+        <ul class="footListBox">
+          <li class="eachList">
+            <p class="ftLogo">Bootslander</p>
+            <div class="ftrows">
+              <p>A108 Adam Street</p>
+              <p>New York, NY 535022</p>
+            </div>
+            <div class="ftrows">
+              <p><b>Phone:</b> +1 5589 55488 55</p>
+              <p><b>Email:</b> info@example.com</p>
+            </div>
+            <div class="socials">
+              <i class="fa-brands fa-facebook-f"></i>
+              <i class="fa-brands fa-twitter"></i>
+              <i class="fa-brands fa-instagram"></i>
+              <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+          </li>
+          <li class="eachList">
+            <p class="title">Useful Links</p>
+            <p class="list">Home</p>
+            <p class="list">About us</p>
+            <p class="list">Services</p>
+            <p class="list">Terms of service</p>
+            <p class="list">Privacy policy</p>
+          </li>
+          <li class="eachList">
+            <p class="title">Our Services</p>
+            <p class="list">Web Design</p>
+            <p class="list">Web Development</p>
+            <p class="list">Product Management</p>
+            <p class="list">Marketing</p>
+            <p class="list">Graphic Design</p>
+          </li>
+          <li class="eachList">
+            <p class="title">Our Newsletter</p>
+            <p class="lists">
+              Subscribe to our newsletter and receive the latest news about our
+              products and services!
+            </p>
+            <div class="input">
+              <input type="text" />
+              <p>Subcribe</p>
+            </div>
+          </li>
+        </ul>
+      </footer>
+    </section>
+
+
+    <!-- Scroll Top -->
+    <a href="#" class="scroll-top"><i class="bi bi-arrow-up-short"></i></a>
+
+    <script src="main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-element-bundle.min.js"></script>
+  </body>
+</html>
